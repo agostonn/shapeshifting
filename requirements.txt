@@ -3,5 +3,4 @@ numpy
 pandas
 streamlit
 torch
-sklearn
 scikit-learn
