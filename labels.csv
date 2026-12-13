@@ -1,0 +1,23 @@
+Name;Description;Picture
+W_max;max. width of shape;W,L,H.jpg
+W_min;min. width of shape;W,L,H.jpg
+L_max;max. length of shape;W,L,H.jpg
+L_min;min. length of shape;W,L,H.jpg
+H_max;max. height of shape;W,L,H.jpg
+H_min;min. height of shape;W,L,H.jpg
+P_Fl_b;perimeter of the ground floor (base);P_Fl_b.jpg
+P_Fl_i;perimeter of the intermediate floor;P_Fl_i.jpg
+P_Fl_t;perimeter of top floor;P_Fl_t.jpg
+P_max_ls;perimeter of max length section;P_max_ls.jpg
+P_min_ls;perimeter of min length section;P_min_ls.jpg
+P_max_cs;perimeter of max cross section;P_max_cs.jpg
+P_min_cs;perimeter of min cross section;P_min_cs.jpg
+A_max_fl;surface of max floor;A_max_fl.jpg
+A_min_fl;surface of min floor;A_min_fl.jpg
+A_max_ls;surface of max length section;A_max_ls.jpg
+A_min_ls;surface of min length section;A_min_ls.jpg
+A_max_cs;surface of max cross section;A_max_cs.jpg
+A_min_cs;surface of min cross section;A_min_cs.jpg
+A_gf;ground floor space;A_gf.jpg
+A_roof;roof surface;A_roof.jpg
+A_sum_fac;sum of all façade surfaces;A_sum_fac.jpg
